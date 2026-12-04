@@ -78,20 +78,6 @@ services:
 
 ---
 
-## $ cat ~/.roadmap
-
-```bash
-while true; do
-    build    "CI/CD pipelines and deployment automation"
-    learn    "async Python, backend architecture"
-    explore  "cloud infrastructure, Linux administration"
-    study    "scalable and distributed systems"
-    break_it && fix_it
-done
-```
-
----
-
 ## $ ./contact --all
 
 - **LinkedIn:** [ayoub-laaoufi](https://www.linkedin.com/in/ayoub-laaoufi/)
