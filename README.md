@@ -16,7 +16,6 @@ typedef struct s_engineer
     const char  *school;
     const char  *country;
     const char  *obsession;
-    const char  *motto;
 }   t_engineer;
 
 int main(void)
@@ -27,7 +26,6 @@ int main(void)
         .school    = "1337 Coding School (42 Network | UM6P)",
         .country   = "Morocco",
         .obsession = "building backends and the infrastructure they run on",
-        .motto     = "reliable software, no magic"
     };
 
     printf("Hi, I'm %s.\n", me.name);
