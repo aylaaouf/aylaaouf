@@ -76,3 +76,5 @@ services:
       - poll()
     restart: unless-stopped
 ```
+## My 42 stats
+[![42 badge](https://flexinette.com/b/wmBJG05qSyuRFq)](https://profile.intra.42.fr/users/aylaaouf)
